@@ -1,0 +1,195 @@
+========================================
+JOBFINDER - INSTALLATION GUIDE
+========================================
+
+QUICK START (5 STEPS):
+
+1. START XAMPP
+   - Open XAMPP Control Panel
+   - Start Apache
+   - Start MySQL
+
+2. CREATE DATABASE
+   - Open browser: http://localhost/phpmyadmin
+   - Click "Import" tab
+   - Choose file: JobFin/database/schema.sql
+   - Click "Go"
+   - Database "jobfinder" will be created with all tables and sample data
+
+3. VERIFY CONFIGURATION
+   - Files are already in: C:/xampp/htdocs/JobFin
+   - Database config is in: config/database.php (default settings work)
+   - Base URL is in: config/config.php (http://localhost/JobFin)
+
+4. ACCESS THE SYSTEM
+   - Open browser
+   - Go to: http://localhost/JobFin
+   - You should see the homepage
+
+5. TEST THE SYSTEM
+   Register as Job Seeker:
+   - Click "Get Started" or "Sign Up"
+   - Choose "Job Seeker"
+   - Enter email and password
+   - Complete the 3-step profile setup
+   - Browse matched jobs!
+
+   Register as Employer:
+   - Click "Sign Up"
+   - Choose "Employer"
+   - Enter email and password
+   - Post your first job
+
+========================================
+KEY FEATURES IMPLEMENTED:
+========================================
+
+FOR JOB SEEKERS:
+✓ Smart profile setup wizard (3 steps)
+✓ Intelligent job matching based on skills
+✓ Auto-filtered job browsing
+✓ Match percentage display
+✓ One-click job application
+✓ Application tracking
+✓ Save jobs for later
+✓ Personalized dashboard
+
+FOR EMPLOYERS:
+✓ Post jobs with skill requirements
+✓ Application management
+✓ Update application status
+✓ View candidate profiles
+✓ Dashboard analytics
+✓ Job performance tracking
+
+SMART MATCHING ALGORITHM:
+✓ Matches based on skills
+✓ Considers experience level
+✓ Checks skill proficiency
+✓ Shows only qualified jobs
+✓ Calculates match percentage
+
+========================================
+FOLDER STRUCTURE:
+========================================
+
+JobFin/
+├── applicant/          (Job seeker pages)
+├── employer/           (Employer pages)
+├── auth/               (Login/Register)
+├── api/                (API endpoints)
+├── config/             (Configuration)
+├── database/           (Database schema)
+├── includes/           (Navigation components)
+├── uploads/            (File uploads - auto-created)
+├── index.php           (Homepage)
+└── README.md           (Detailed documentation)
+
+========================================
+DEFAULT SAMPLE DATA:
+========================================
+
+The database includes:
+- 12 job categories
+- 50+ skills across multiple categories
+- No default users (you create your own)
+
+========================================
+TROUBLESHOOTING:
+========================================
+
+Problem: Can't access http://localhost/JobFin
+Solution: Make sure Apache is running in XAMPP
+
+Problem: Database connection error
+Solution: Check MySQL is running, database name is "jobfinder"
+
+Problem: Blank page
+Solution: Check PHP errors in config/config.php
+
+Problem: Can't upload files
+Solution: uploads/ folder will be auto-created, or create manually
+
+Problem: Jobs not showing for applicants
+Solution: Complete all 3 steps of profile setup and add skills
+
+========================================
+TESTING WORKFLOW:
+========================================
+
+1. Create Applicant Account:
+   - Register as "Job Seeker"
+   - Complete profile (name, experience)
+   - Add skills (e.g., PHP, JavaScript, MySQL)
+   - Dashboard shows matched jobs
+
+2. Create Employer Account:
+   - Register as "Employer"  
+   - Post a job
+   - Add required skills matching applicant skills
+   - Set experience level
+
+3. Test Matching:
+   - Login as applicant
+   - See the job appear in dashboard
+   - View match percentage
+   - Apply for the job
+
+4. Test Application Management:
+   - Login as employer
+   - View applications
+   - Update application status
+   - Applicant receives notifications
+
+========================================
+SECURITY NOTES:
+========================================
+
+✓ Passwords are hashed with bcrypt
+✓ SQL injection prevention (prepared statements)
+✓ XSS protection (input sanitization)
+✓ File upload validation
+✓ Session security
+✓ User type verification
+
+========================================
+CUSTOMIZATION:
+========================================
+
+Add New Skills:
+- Edit database/schema.sql before importing
+- Or insert directly via phpMyAdmin
+
+Change Colors/Theme:
+- Tailwind CSS classes in HTML files
+- Main color: indigo-600
+
+Modify Matching Algorithm:
+- See applicant/dashboard.php
+- Adjust SQL query logic
+
+========================================
+SUPPORT:
+========================================
+
+For issues:
+1. Check XAMPP is running
+2. Verify database exists
+3. Check PHP error logs
+4. Review README.md for details
+
+========================================
+NEXT STEPS:
+========================================
+
+1. Create test accounts
+2. Post sample jobs
+3. Test the matching system
+4. Customize for your needs
+5. Add more features as needed
+
+========================================
+
+System is ready to use! Visit: http://localhost/JobFin
+
+Happy Job Hunting! 🎯

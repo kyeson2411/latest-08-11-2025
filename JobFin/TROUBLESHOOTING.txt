@@ -1,0 +1,157 @@
+========================================
+JOBFINDER - TROUBLESHOOTING GUIDE
+========================================
+
+ISSUE: "Get Started Page Not Found"
+========================================
+
+✅ SOLUTION APPLIED:
+   1. Fixed session issue - properly saves before redirecting
+   2. Fixed redirect paths in get-started.php steps
+   3. All internal redirects now use correct folder paths
+   
+   The file is located at: applicant/get-started.php
+   NOT at: get-started.php (root)
+
+🔧 TO FIX THIS ISSUE:
+
+1. CLEAR BROWSER CACHE
+   - Press Ctrl + Shift + Delete
+   - Clear cookies and cached files
+   - Or use Incognito/Private mode
+
+2. RESTART APACHE
+   - Open XAMPP Control Panel
+   - Stop Apache
+   - Start Apache again
+
+3. TEST THE SYSTEM
+   - Visit: http://localhost/JobFin/test.php
+   - This will show you if everything is working
+   - Check all green checkmarks ✅
+
+4. TRY REGISTERING AGAIN
+   - Go to: http://localhost/JobFin
+   - Click "Get Started" or "Sign Up"
+   - Choose "Job Seeker"
+   - Use test email: test@test.com
+   - Password: test123
+   - It should redirect to Get Started page
+
+========================================
+OTHER COMMON ISSUES & SOLUTIONS
+========================================
+
+❌ PROBLEM: "Database Connection Failed"
+✅ SOLUTION:
+   1. Make sure MySQL is running in XAMPP
+   2. Import the database:
+      - http://localhost/phpmyadmin
+      - Import schema.sql first
+      - Import sample_data.sql second
+
+❌ PROBLEM: "Page is Blank or White Screen"
+✅ SOLUTION:
+   1. Check Apache error logs in XAMPP
+   2. Make sure error_reporting is on in config.php
+   3. Check if all files were created properly
+
+❌ PROBLEM: "Can't Access Dashboard"
+✅ SOLUTION:
+   1. Make sure you're logged in
+   2. Check session is working (use test.php)
+   3. Try logging in with sample accounts:
+      - maria.santos@email.com / test123
+
+❌ PROBLEM: "No Jobs Showing on Dashboard"
+✅ SOLUTION:
+   1. Import sample_data.sql
+   2. Complete all 3 steps of profile setup
+   3. Add skills in Step 3
+   4. Jobs should appear that match your skills
+
+❌ PROBLEM: "Upload Folder Error"
+✅ SOLUTION:
+   1. The system auto-creates folders
+   2. If error persists, manually create:
+      - uploads/resumes
+      - uploads/profiles
+      - uploads/logos
+   3. Make sure folders are writable
+
+========================================
+DIRECT ACCESS LINKS
+========================================
+
+Test Page (Check System):
+http://localhost/JobFin/test.php
+
+Home Page:
+http://localhost/JobFin
+
+Register:
+http://localhost/JobFin/auth/register.php
+
+Login:
+http://localhost/JobFin/auth/login.php
+
+Get Started Page (CORRECT PATH):
+http://localhost/JobFin/applicant/get-started.php
+
+⚠️ WRONG PATH (will show 404):
+http://localhost/JobFin/get-started.php
+
+========================================
+VERIFICATION CHECKLIST
+========================================
+
+Run through this checklist:
+
+□ XAMPP Apache is running
+□ XAMPP MySQL is running
+□ Database "jobfinder" exists
+□ schema.sql imported successfully
+□ sample_data.sql imported successfully
+□ test.php shows all green checkmarks
+□ Can access http://localhost/JobFin
+□ Can register new account
+□ Redirects to get-started.php work
+
+========================================
+TEST WITH SAMPLE ACCOUNTS
+========================================
+
+Instead of creating new account, try logging in:
+
+Email: maria.santos@email.com
+Password: test123
+
+This should work immediately if database is imported!
+
+If it doesn't work, the database wasn't imported correctly.
+
+========================================
+STILL NOT WORKING?
+========================================
+
+1. Visit test.php to see detailed diagnostics:
+   http://localhost/JobFin/test.php
+
+2. Check what's showing as ❌ (red X)
+
+3. Common fixes:
+   - Restart Apache and MySQL
+   - Clear browser cache completely
+   - Re-import database files
+   - Check BASE_URL in config/config.php
+
+4. Make sure folder path is correct:
+   - Files should be in: C:/xamp/htdocs/JobFin
+   - Access via: http://localhost/JobFin
+
+========================================
+
+The system should now work perfectly! 🎉
+
+If you still see errors, run test.php and check
+which items show red X marks (❌).

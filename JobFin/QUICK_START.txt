@@ -1,0 +1,93 @@
+╔════════════════════════════════════════════════════════════════╗
+║                JOBFINDER - QUICK START GUIDE                   ║
+╚════════════════════════════════════════════════════════════════╝
+
+📦 SETUP IN 3 EASY STEPS:
+
+1️⃣  START XAMPP
+   • Open XAMPP Control Panel
+   • Start Apache ✓
+   • Start MySQL ✓
+
+2️⃣  IMPORT DATABASE
+   • Go to: http://localhost/phpmyadmin
+   • Click "Import" tab
+   
+   First Import:
+   • Select: database/schema.sql
+   • Click "Go"
+   
+   Second Import:
+   • Select: database/sample_data.sql
+   • Click "Go"
+
+3️⃣  OPEN APPLICATION
+   • Open browser
+   • Visit: http://localhost/JobFin
+   • Done! 🎉
+
+╔════════════════════════════════════════════════════════════════╗
+║                    TEST ACCOUNTS READY                         ║
+╚════════════════════════════════════════════════════════════════╝
+
+🔐 ALL PASSWORDS: test123
+
+👤 JOB SEEKERS:
+   ✉️  maria.santos@email.com          (Intermediate Web Dev)
+   ✉️  juan.delacruz@email.com         (Senior Full Stack)
+   ✉️  ana.reyes@email.com             (UI/UX Designer)
+   ✉️  carlos.mendoza@email.com        (Python Developer)
+   ✉️  sofia.garcia@email.com          (Junior Developer)
+
+🏢 EMPLOYERS:
+   ✉️  hr@techhubmanila.com            (TechHub Manila)
+   ✉️  careers@digitalinnovations.ph   (Digital Innovations)
+   ✉️  jobs@creativedesignstudio.ph    (Creative Design)
+   ✉️  recruitment@datatechsolutions.com (DataTech Solutions)
+
+╔════════════════════════════════════════════════════════════════╗
+║                  WHAT'S INCLUDED                               ║
+╚════════════════════════════════════════════════════════════════╝
+
+✓ 5 Applicants with complete profiles
+✓ 4 Employers with company info
+✓ 7 Active job postings
+✓ All salaries in Philippine Peso (₱)
+✓ Smart matching algorithm configured
+✓ Skills and requirements set up
+
+╔════════════════════════════════════════════════════════════════╗
+║                   TRY THIS TEST                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+1. Login: maria.santos@email.com / test123
+2. Check Dashboard - See matched jobs! 
+3. Browse Jobs - Try filters
+4. Apply for "Full Stack Web Developer"
+5. Logout
+6. Login: hr@techhubmanila.com / test123
+7. Check Applications - See Maria's application
+8. Update her status to "Interview"
+9. Done! Test the full workflow! ✨
+
+╔════════════════════════════════════════════════════════════════╗
+║               CURRENCY = PHILIPPINE PESO (₱)                   ║
+╚════════════════════════════════════════════════════════════════╝
+
+All salaries display as:
+₱20,000 - ₱30,000
+₱50,000 - ₱80,000
+etc.
+
+System is configured for Philippines! 🇵🇭
+
+╔════════════════════════════════════════════════════════════════╗
+║                    NEED HELP?                                  ║
+╚════════════════════════════════════════════════════════════════╝
+
+📄 Full Documentation: README.md
+📄 Installation Guide: INSTALLATION.txt
+📄 Sample Data Info: database/SAMPLE_DATA_README.txt
+
+---
+Enjoy your JobFinder system! 🎯

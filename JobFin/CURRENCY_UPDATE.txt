@@ -1,0 +1,123 @@
+========================================
+CURRENCY UPDATE TO PHILIPPINE PESO (₱)
+========================================
+
+✅ ALL CHANGES COMPLETED!
+
+All currency displays in the system now show Philippine Peso (₱) instead of USD ($).
+
+========================================
+CHANGES MADE:
+========================================
+
+1. config/config.php
+   ✅ Default currency changed from 'USD' to 'PHP'
+   ✅ Added ₱ symbol for Philippine Peso
+   ✅ formatSalary() function now defaults to PHP
+
+2. employer/post-job.php
+   ✅ "Salary Min (USD)" → "Salary Min (₱ PHP)"
+   ✅ "Salary Max (USD)" → "Salary Max (₱ PHP)"
+
+3. applicant/get-started.php
+   ✅ "Expected Salary Range (USD)" → "Expected Salary Range (₱ PHP)"
+
+4. ALL Job Display Pages:
+   ✅ applicant/view-job.php
+   ✅ applicant/saved-jobs.php
+   ✅ applicant/dashboard.php
+   ✅ applicant/browse-jobs.php
+   ✅ applicant/my-applications.php
+   ✅ applicant/profile.php
+   ✅ index.php (homepage)
+   
+   Changed: <i class="fas fa-dollar-sign"></i> $
+   To: 💰 ₱
+
+========================================
+HOW IT LOOKS NOW:
+========================================
+
+Before:
+-------
+Salary: $50,000 - $80,000
+Label: Salary Min (USD)
+Icon: 💵 (dollar sign)
+
+After:
+------
+Salary: ₱50,000 - ₱80,000
+Label: Salary Min (₱ PHP)
+Icon: 💰 (money bag)
+
+========================================
+EXAMPLES:
+========================================
+
+Job Posting Form:
+-----------------
+Salary Min (₱ PHP): [50000]
+Salary Max (₱ PHP): [80000]
+
+Job Display:
+------------
+💰 ₱50,000 - ₱80,000
+
+Applicant Profile:
+------------------
+Expected Salary Range (₱ PHP)
+Min: 30000  Max: 50000
+
+Profile Display:
+----------------
+💰 Salary Expectations
+₱30,000 - ₱50,000
+
+========================================
+DATABASE CURRENCY FIELD:
+========================================
+
+Jobs table has: salary_currency = 'PHP'
+
+The formatSalary() function uses this to display
+the correct currency symbol automatically.
+
+All existing jobs in the database already have
+salary_currency set to 'PHP' from sample_data.sql
+
+========================================
+TESTING:
+========================================
+
+1. Visit any job listing page
+   ✅ Should show: 💰 ₱30,000 - ₱50,000
+
+2. View job details
+   ✅ Should show: 💰 ₱60,000 - ₱90,000 per year
+
+3. Create/Post a job
+   ✅ Form labels: "Salary Min (₱ PHP)"
+
+4. Applicant profile setup
+   ✅ Form label: "Expected Salary Range (₱ PHP)"
+
+5. View applicant profile
+   ✅ Should show: ₱30,000 - ₱50,000
+
+========================================
+NO DATABASE CHANGES NEEDED!
+========================================
+
+Since the database already stores:
+- salary_currency = 'PHP'
+- Numeric values without currency symbols
+
+All existing jobs automatically show
+in Philippine Peso after these code updates!
+
+Just refresh the pages to see the changes! 🎉
+
+========================================
+
+Your JobFinder system is now fully configured
+for the Philippine market! 🇵🇭
